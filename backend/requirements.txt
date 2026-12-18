@@ -83,7 +83,7 @@ kombu==5.6.2
 markupsafe==3.0.3
 matplotlib-inline==0.2.2
 mccabe==0.7.0
-msgpack==1.2.1
+msgpack==1.2.3
 multidict==6.9.1
 mypy-extensions==1.1.0
 nodeenv==1.10.0
